@@ -1,4 +1,3 @@
-# Home
 
 ## Lupa Pro
 
