@@ -7,8 +7,6 @@
 - **Jhon Moncayo**
 - **Camilo Alejandro Toro Sánchez**
 
-## Título del proyecto
-Lupa Pro : Una Plataforma Web de Redes Profesionales
 
 ## Índice
 1. [Introducción](1.-Introducción)
