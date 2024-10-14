@@ -1,20 +1,3 @@
-# HU001 - Iniciar Sesión
-
-## Descripción
-Como **usuario registrado**, quiero **iniciar sesión en la plataforma** para **acceder a mi perfil y funcionalidades**.
-
-## Criterios de Aceptación
-1. El sistema debe permitir el inicio de sesión con correo electrónico y contraseña.
-2. Se debe mostrar un mensaje de error si las credenciales son incorrectas.
-
-## Mockups
-![Mockup de Iniciar Sesión](https://link-a-tu-imagen-mockup.com/mockup-iniciar-sesion.png)
-
-## Autor
-[Tu Nombre]
-
-[Anterior: Home](Home) | [Siguiente: HU002 - Registro mediante redes sociales](HU002-Registro-mediante-redes-sociales)
-
 ## Historia de usuario detallada
 
 | Identificador           | HU001                          | 
@@ -22,19 +5,22 @@ Como **usuario registrado**, quiero **iniciar sesión en la plataforma** para **
 | Nombre                  | Iniciar Sesión                 | 
 | Descripción             | Como usuario registrado, quiero iniciar sesión en la plataforma para acceder a mi perfil y funcionalidades. | 
 | Criterios de aceptación | 1. El sistema debe permitir el inicio de sesión con correo electrónico y contraseña.  | 
-|                         | 2. El sistema debe mostrar un mensaje de error si las credenciales son incorrectas.  |
-|                         | 3. El inicio de sesión debe ser seguro y cifrado.                                      |
-| Mockups                 | [Mockup de Iniciar Sesión](https://link-a-tu-mockup.com/mockup-iniciar-sesion.png) | 
+|                         | 2. Se debe mostrar un mensaje de error si las credenciales son incorrectas.  |
+|                         | 3. El inicio de sesión debe ser seguro y utilizar cifrado para la protección de datos.  |
+|                         | 4. El usuario debe poder cerrar sesión de manera segura. |
+|                         | 5. Si se olvida la contraseña, el usuario debe poder solicitar su recuperación desde la pantalla de inicio de sesión. |
+|                         | 6. El sistema debe recordar al usuario en dispositivos de confianza si lo solicita. |
+| Mockups                 | ![Mockup de Iniciar Sesión](https://link-a-tu-mockup.com/mockup-iniciar-sesion.png) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | La historia no está completa porque falta especificar detalles de seguridad. | Juan Pablo Reyes |
-| Consistente   | La historia es consistente porque cumple con los criterios de autenticación.   | Juan Pablo Reyes |
-| Negociable    | La autenticación es imprescindible, no puede negociarse en un sistema seguro.   | Juan Pablo Reyes |
-| Valiosa       | Es valiosa porque protege los datos del usuario.                              | Juan Pablo Reyes |
-| Estimable     | Se puede estimar con precisión el tiempo de implementación.                   | Juan Pablo Reyes |
-| Pequeña       | Tiene un tamaño adecuado y no necesita subdividirse.                          | Juan Pablo Reyes |
-| Comprobable   | Es comprobable mediante pruebas de autenticación.                             | Juan Pablo Reyes |
+| Completo      | La historia está completa con todos los aspectos de seguridad de autenticación incluidos. | Helen Alejandra |
+| Consistente   | La historia es consistente porque se alinea con el flujo de inicio de sesión típico.   | Helen Alejandra |
+| Negociable    | No es negociable ya que el inicio de sesión es imprescindible en el sistema.   | Helen Alejandra |
+| Valiosa       | Esta historia es crítica porque sin ella los usuarios no podrían acceder a sus cuentas. | Helen Alejandra |
+| Estimable     | Se puede estimar porque tiene un tiempo claro de desarrollo.                   | Helen Alejandra |
+| Pequeña       | La historia tiene un tamaño adecuado para su implementación en un sprint.       | Helen Alejandra |
+| Comprobable   | La historia es comprobable mediante pruebas de inicio y cierre de sesión.      | Helen Alejandra |
 
