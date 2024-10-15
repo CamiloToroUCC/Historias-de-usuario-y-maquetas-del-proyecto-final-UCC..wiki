@@ -11,7 +11,7 @@
 |                         | 5. El registro debe completar automáticamente los datos básicos del perfil del usuario, como nombre y correo. |
 |                         | 6. Se debe requerir la verificación del correo electrónico una vez completado el registro. |
 |                         | 7. El sistema debe ofrecer al usuario revisar y aceptar los términos antes del registro. |
-| Mockups                 | ![Mockup de Registro con Redes Sociales](https://link-a-tu-mockup.com/mockup-redes-sociales.png) | 
+| Mockups                 | ![Mockup de Registro con Redes Sociales](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%202.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
