@@ -9,7 +9,7 @@
 |                         | 3. Cada habilidad puede tener una longitud máxima de 50 caracteres. |
 |                         | 4. El usuario debe poder editar o eliminar las habilidades en cualquier momento. |
 |                         | 5. Las habilidades deben mostrarse de forma clara y organizada en el perfil. |
-| Mockups                 | ![Mockup de Agregar Habilidades](https://link-a-tu-mockup.com/mockup-agregar-habilidades.png) | 
+| Mockups                 | ![Mockup de Agregar Habilidades](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%209.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
