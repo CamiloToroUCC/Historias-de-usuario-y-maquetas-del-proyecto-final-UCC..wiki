@@ -19,12 +19,12 @@
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | La historia incluye todos los pasos necesarios para la carga de imágenes. | Helen Alejandra |
-| Consistente   | Consistente con las prácticas de carga de imágenes en redes sociales. | Helen Alejandra |
-| Negociable    | La personalización mediante foto es importante pero podría ser opcional. | Helen Alejandra |
-| Valiosa       | Permite a los usuarios personalizar su perfil. | Helen Alejandra |
-| Estimable     | Se puede estimar el tiempo de desarrollo ya que es una función estándar. | Helen Alejandra |
-| Pequeña       | La historia tiene un tamaño adecuado para un sprint. | Helen Alejandra |
-| Comprobable   | Comprobable mediante pruebas de carga y visualización de imágenes. | Helen Alejandra |
+| Completo      | La historia incluye todos los aspectos de edición de perfil necesarios. | Helen Alejandra |
+| Consistente   | Consistente con los flujos de edición de perfil en plataformas similares. | Helen Alejandra |
+| Negociable    | No es negociable ya que la actualización del perfil es crucial para la plataforma. | Helen Alejandra |
+| Valiosa       | Permite a los usuarios mantener su información actualizada. | Helen Alejandra |
+| Estimable     | Estimable debido a su claridad y tamaño limitado. | Helen Alejandra |
+| Pequeña       | La historia es pequeña y adecuada para un sprint. | Helen Alejandra |
+| Comprobable   | Comprobable mediante pruebas de edición y visualización de perfil. | Helen Alejandra |
 
-[Anterior: HU011 - Editar perfil](HU011-Editar-perfil) | [Siguiente: HU013 - Personalizar banner](HU013-Personalizar-banner)
+[Anterior: HU010 - Agregar certificaciones](HU010-Agregar-certificaciones) | [Siguiente: HU012 - Subir foto de perfil](HU012-Subir-foto-de-perfil)
