@@ -10,7 +10,7 @@
 |                         | 4. La fecha de finalización no debe ser futura. |
 |                         | 5. El usuario debe poder editar o eliminar su información académica. |
 |                         | 6. Se debe notificar al usuario sobre el éxito al agregar educación. |
-| Mockups                 | ![Mockup de Agregar Educación](https://link-a-tu-mockup.com/mockup-agregar-educacion.png) | 
+| Mockups                 | ![Mockup de Agregar Educación](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%208.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
