@@ -26,17 +26,4 @@
 | Pequeña       | Adecuada para un sprint. | Helen Alejandra |
 | Comprobable   | Comprobable mediante pruebas de inicio y cierre de sesión. | Helen Alejandra |
 
-[Anterior: HU002 - Registro mediante redes sociales](HU002-Registro-mediante-redes-sociales) | [Siguiente: HU003 - Verificación de correo electrónico](HU003-Verificacion-de-correo-electronico)
-
-
-| Criterio      | Comentario                                | Realizado por    |
-|---------------|-------------------------------------------|------------------|
-| Completo      | Incluye todos los aspectos de seguridad y autenticación. | Helen Alejandra |
-| Consistente   | La historia es consistente con los estándares de inicio de sesión. | Helen Alejandra |
-| Negociable    | No negociable, es esencial para el sistema. | Helen Alejandra |
-| Valiosa       | Es fundamental para el acceso a la plataforma. | Helen Alejandra |
-| Estimable     | Estimable porque sigue patrones comunes de autenticación. | Helen Alejandra |
-| Pequeña       | Adecuada para un sprint. | Helen Alejandra |
-| Comprobable   | Comprobable mediante pruebas de inicio y cierre de sesión. | Helen Alejandra |
-
-[Anterior: HU002 - Registro mediante redes sociales](HU002-Registro-mediante-redes-sociales) | [Siguiente: HU003 - Verificación de correo electrónico](HU003-Verificacion-de-correo-electronico)
+| [Siguiente: HU003 - Verificación de correo electrónico](HU003-Verificacion-de-correo-electronico)
