@@ -1,17 +1,26 @@
-# HU013 - Personalizar banner
+## Historia de usuario detallada
 
-## Descripción
-Como **usuario registrado**, quiero **subir una imagen para el banner de mi perfil** para **personalizar mi cuenta y mostrar algo único en mi perfil**.
+| Identificador           | HU013                          | 
+|-------------------------|--------------------------------| 
+| Nombre                  | Personalizar banner            | 
+| Descripción             | Como usuario registrado, quiero personalizar mi perfil mediante la carga de una imagen para mi banner. | 
+| Criterios de aceptación | 1. El sistema debe permitir la carga de una imagen de banner en formato JPG o PNG. | 
+|                         | 2. La imagen no debe superar los 5 MB de tamaño. |
+|                         | 3. El usuario debe poder cambiar o eliminar el banner en cualquier momento. |
+|                         | 4. Se debe mostrar una vista previa de la imagen antes de subirla. |
+|                         | 5. El banner debe ser visible en el perfil público del usuario después de ser subido. |
+| Mockups                 | ![Mockup de Personalizar Banner](https://link-a-tu-mockup.com/mockup-personalizar-banner.png) | 
+| Autor                   | @CamiloToroUCC                 | 
 
-## Criterios de Aceptación
-1. El sistema debe permitir subir una imagen de portada.
-2. La imagen debe ser visible en el perfil público del usuario.
-3. El usuario debe poder cambiar o eliminar la imagen de banner en cualquier momento.
-
-## Mockups
-![Mockup de Banner de Perfil](https://link-a-tu-imagen-mockup.com/mockup-banner.png)
-
-## Autor
-[Tu Nombre]
+### Revisión
+| Criterio      | Comentario                                | Realizado por    |
+|---------------|-------------------------------------------|------------------|
+| Completo      | La historia cubre todos los aspectos necesarios para personalizar el banner. | Helen Alejandra |
+| Consistente   | Consistente con las funciones de personalización en plataformas similares. | Helen Alejandra |
+| Negociable    | La personalización es importante, pero puede ser opcional. | Helen Alejandra |
+| Valiosa       | Permite a los usuarios expresar su identidad profesional. | Helen Alejandra |
+| Estimable     | Se puede estimar el tiempo de desarrollo basado en funciones estándar. | Helen Alejandra |
+| Pequeña       | La historia es adecuada para su implementación en un sprint. | Helen Alejandra |
+| Comprobable   | Comprobable mediante pruebas de carga y visualización del banner. | Helen Alejandra |
 
 [Anterior: HU012 - Subir foto de perfil](HU012-Subir-foto-de-perfil) | [Siguiente: HU014 - Crear actualizaciones de estado](HU014-Crear-actualizaciones-de-estado)
