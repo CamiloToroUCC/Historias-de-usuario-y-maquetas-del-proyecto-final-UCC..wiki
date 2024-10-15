@@ -11,7 +11,7 @@
 |                         | 5. El sistema debe bloquear la cuenta después de 5 intentos fallidos de inicio de sesión. |
 |                         | 6. Debe permitir recordar la sesión en dispositivos de confianza. |
 |                         | 7. El sistema debe enviar un correo electrónico de notificación ante intentos fallidos reiterados. |
-| Mockups                 | ![Mockup de Iniciar Sesión](https://link-a-tu-mockup.com/mockup-iniciar-sesion.png) | 
+| Mockups                 | ![Mockup de Iniciar Sesión](https://www.figma.com/proto/ATvIOknpvHlpevQtpTCRNN/Untitled?node-id=1-28&node-type=frame&t=AibzJ8hjnfo86tqA-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
