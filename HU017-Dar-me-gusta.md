@@ -11,18 +11,18 @@
 |                         | 5. El sistema debe evitar que un usuario dé "me gusta" múltiples veces a la misma publicación. |
 |                         | 6. La acción de "dar me gusta" debe ser registrada para análisis de interacción. |
 | Mockups                 | ![Mockup de Dar Me Gusta](https://link-a-tu-mockup.com/mockup-dar-me-gusta.png) | 
-| Autor                   | @CamiloToroUCC                 | 
+| Autor                   | @HelenMoncayo.ucc              | 
 
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | La historia incluye todos los detalles sobre la función de "me gusta". | Helen Alejandra |
-| Consistente   | Consistente con las características comunes de interacción en redes sociales. | Helen Alejandra |
-| Negociable    | No es negociable, ya que es una funcionalidad esencial para la interacción. | Helen Alejandra |
-| Valiosa       | Permite a los usuarios expresar su apoyo y mejorar la comunidad. | Helen Alejandra |
-| Estimable     | Se puede estimar el tiempo de implementación. | Helen Alejandra |
-| Pequeña       | La historia es manejable y adecuada para su implementación. | Helen Alejandra |
-| Comprobable   | Comprobable mediante pruebas de interacción y visualización de "me gusta". | Helen Alejandra |
+| Completo      | La historia incluye todos los detalles sobre la función de "me gusta". | Camilo Toro |
+| Consistente   | Consistente con las características comunes de interacción en redes sociales. | Camilo Toro |
+| Negociable    | No es negociable, ya que es una funcionalidad esencial para la interacción. | Camilo Toro |
+| Valiosa       | Permite a los usuarios expresar su apoyo y mejorar la comunidad. | Camilo Toro |
+| Estimable     | Se puede estimar el tiempo de implementación. | Camilo Toro |
+| Pequeña       | La historia es manejable y adecuada para su implementación. | Camilo Toro |
+| Comprobable   | Comprobable mediante pruebas de interacción y visualización de "me gusta". | Camilo Toro|
 
 ---
 
