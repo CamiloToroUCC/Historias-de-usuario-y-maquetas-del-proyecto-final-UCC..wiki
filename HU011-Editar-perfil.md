@@ -9,6 +9,10 @@
 |                         | 3. La imagen debe ser visible en el perfil público del usuario. |
 |                         | 4. El sistema debe mostrar una vista previa de la imagen antes de subirla. |
 |                         | 5. El usuario debe poder cambiar o eliminar la foto de perfil en cualquier momento. |
+|                         | 6. El campo editado "Nombre" no debe estar vacío. |
+|                         | 7. El campo editado "Descripción" debe permitir hasta 500 caracteres. |
+|                         | 8. Se debe notificar al usuario cuando el perfil haya sido editado correctamente. |
+|                         | 9. El sistema debe permitir que el usuario edite su perfil en cualquier momento. |
 | Mockups                 | ![Mockup de Subir Foto de Perfil](https://link-a-tu-mockup.com/mockup-subir-foto.png) | 
 | Autor                   | @CamiloToroUCC                 | 
 
