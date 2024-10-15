@@ -10,7 +10,7 @@
 |                         | 4. Se debe mostrar una vista previa de la imagen antes de subirla. |
 |                         | 5. El banner debe ser visible en el perfil público del usuario después de ser subido. |
 |                         | 6. El usuario debe recibir una notificación de éxito al guardar el banner. |
-| Mockups                 | ![Mockup de Personalizar Banner](![image](https://github.com/user-attachments/assets/583a9721-159e-4f8f-a8bc-dd787ba20ebb)) | 
+| Mockups                 | ![Mockup de Personalizar Banner]((https://github.com/user-attachments/assets/583a9721-159e-4f8f-a8bc-dd787ba20ebb)) | 
 | Autor                   | @HelenMoncayo.ucc                | 
 
 ### Revisión
