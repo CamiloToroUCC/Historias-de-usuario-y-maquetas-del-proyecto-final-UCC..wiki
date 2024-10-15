@@ -4,7 +4,7 @@
 |-------------------------|--------------------------------| 
 | Nombre                  | Registro mediante redes sociales | 
 | Descripción             | Como nuevo usuario, quiero registrarme utilizando mi cuenta de redes sociales para facilitar el proceso de registro. | 
-| Criterios de aceptación | 1. El sistema debe permitir al usuario registrarse con cuentas de Facebook, Google y LinkedIn. | 
+| Criterios de aceptación | 1. El sistema debe permitir al usuario registrarse con cuentas de Facebook, Google u otros Servicios. | 
 |                         | 2. El sistema debe redirigir al usuario a la página de autorización de la red social seleccionada. |
 |                         | 3. Si la cuenta ya está vinculada, el sistema debe notificar al usuario. |
 |                         | 4. El usuario debe poder desvincular su cuenta de la red social si lo desea. |
