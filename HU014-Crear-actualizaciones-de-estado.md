@@ -11,17 +11,18 @@
 |                         | 5. Las actualizaciones no pueden estar vacías; se debe mostrar un mensaje de error. |
 |                         | 6. El sistema debe notificar a los contactos sobre las nuevas actualizaciones. |
 | Mockups                 | ![Mockup de Crear Actualizaciones](https://link-a-tu-mockup.com/mockup-crear-actualizacion.png) | 
-| Autor                   | @CamiloToroUCC                 | 
+| Autor                   | @HelenMoncayo.ucc              | 
+
 
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | La historia está completa con todas las funcionalidades necesarias. | Helen Alejandra |
-| Consistente   | Es consistente con las prácticas de publicación de contenido en redes sociales. | Helen Alejandra |
-| Negociable    | No es negociable, ya que es fundamental para la interacción social. | Helen Alejandra |
-| Valiosa       | Permite a los usuarios compartir sus pensamientos y logros. | Helen Alejandra |
-| Estimable     | La historia es estimable y el tiempo de implementación es claro. | Helen Alejandra |
-| Pequeña       | La historia tiene un tamaño adecuado y se puede implementar en un sprint. | Helen Alejandra |
-| Comprobable   | Comprobable mediante pruebas de publicación y visualización de actualizaciones. | Helen Alejandra |
+| Completo      | La historia cubre todos los aspectos necesarios para personalizar el banner. | Camilo Toro |
+| Consistente   | Consistente con las funciones de personalización en plataformas similares. | Camilo Toro  |
+| Negociable    | La personalización es importante, pero puede ser opcional. | Camilo Toro  |
+| Valiosa       | Permite a los usuarios expresar su identidad profesional. | Camilo Toro  |
+| Estimable     | Se puede estimar el tiempo de desarrollo basado en funciones estándar. | Camilo Toro  |
+| Pequeña       | La historia es adecuada para su implementación en un sprint. | Camilo Toro  |
+| Comprobable   | Comprobable mediante pruebas de carga y visualización del banner. | Camilo Toro  |
 
 [Anterior: HU013 - Personalizar banner](HU013-Personalizar-banner) | [Siguiente: HU015 - Publicar en el perfil](HU015-Publicar-en-el-perfil)
