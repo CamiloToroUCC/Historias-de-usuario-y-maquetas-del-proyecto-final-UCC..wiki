@@ -8,7 +8,7 @@
 |                         | 2. La imagen debe tener un tamaño máximo de 5 MB. |
 |                         | 3. Se debe mostrar una vista previa del banner antes de guardarlo. |
 |                         | 4. El usuario debe recibir una notificación de éxito al guardar el banner. |
-| Mockups                 | ![Mockup Personalizar Banner][(https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2013.png?raw=true] | 
+| Mockups                 | ![Mockup Personalizar Banner](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2013.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
