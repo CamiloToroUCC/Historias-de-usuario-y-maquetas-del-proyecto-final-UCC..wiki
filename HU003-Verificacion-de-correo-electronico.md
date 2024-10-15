@@ -10,7 +10,7 @@
 |                         | 4. Si el correo electrónico no está registrado, se debe mostrar un mensaje de error. |
 |                         | 5. Al hacer clic en el enlace de verificación, el sistema debe validar la cuenta del usuario y permitir el acceso a todas las funcionalidades. |
 |                         | 6. El sistema debe informar al usuario sobre el éxito de la verificación. |
-| Mockups                 | ![Mockup de Verificación de Correo][(https://link-a-tu-mockup.com/mockup-verificacion-correo.png](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%203.png?raw=true)) | 
+| Mockups                 | ![Mockup de Verificación de Correo][(![image](https://github.com/user-attachments/assets/1f209cd9-86f5-46a6-9e60-1483a42cdf9b)] | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
