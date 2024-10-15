@@ -12,6 +12,6 @@ Como **usuario registrado**, quiero **subir una foto de perfil** para **personal
 ![Mockup de Foto de Perfil](https://link-a-tu-imagen-mockup.com/mockup-foto-perfil.png)
 
 ## Autor
-[Tu Nombre]
+[@HelenMoncayo.ucc]
 
 [Anterior: HU011 - Editar perfil](HU011-Editar-perfil) | [Siguiente: HU013 - Personalizar banner](HU013-Personalizar-banner)
