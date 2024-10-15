@@ -11,10 +11,23 @@
 |                         | 5. El sistema debe bloquear la cuenta después de 5 intentos fallidos de inicio de sesión. |
 |                         | 6. Debe permitir recordar la sesión en dispositivos de confianza. |
 |                         | 7. El sistema debe enviar un correo electrónico de notificación ante intentos fallidos reiterados. |
-| Mockups                 | ![Mockup de Iniciar Sesión]![](https://www.figma.com/proto/ATvIOknpvHlpevQtpTCRNN/Untitled?node-id=1-28&node-type=frame&t=AibzJ8hjnfo86tqA-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1) | 
+| Mockups                 | ![Mockup de Iniciar Sesión](https://link-a-tu-mockup.com/mockup-iniciar-sesion.png) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
+
+| Criterio      | Comentario                                | Realizado por    |
+|---------------|-------------------------------------------|------------------|
+| Completo      | Incluye todos los aspectos de seguridad y autenticación. | Helen Alejandra |
+| Consistente   | La historia es consistente con los estándares de inicio de sesión. | Helen Alejandra |
+| Negociable    | No negociable, es esencial para el sistema. | Helen Alejandra |
+| Valiosa       | Es fundamental para el acceso a la plataforma. | Helen Alejandra |
+| Estimable     | Estimable porque sigue patrones comunes de autenticación. | Helen Alejandra |
+| Pequeña       | Adecuada para un sprint. | Helen Alejandra |
+| Comprobable   | Comprobable mediante pruebas de inicio y cierre de sesión. | Helen Alejandra |
+
+[Anterior: HU002 - Registro mediante redes sociales](HU002-Registro-mediante-redes-sociales) | [Siguiente: HU003 - Verificación de correo electrónico](HU003-Verificacion-de-correo-electronico)
+
 
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
