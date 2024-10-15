@@ -10,7 +10,7 @@
 |                         | 4. Se debe mostrar una vista previa del contenido antes de publicarlo. |
 |                         | 5. Si el archivo excede el tamaño máximo permitido (10MB), se debe mostrar un mensaje de error. |
 |                         | 6. El sistema debe aceptar un máximo de 10 archivos por publicación. |
-| Mockups                 | ![Mockup de Compartir Contenido Multimedia](https://link-a-tu-mockup.com/mockup-compartir-contenido.png) | 
+| Mockups                 | ![Mockup de Compartir Contenido Multimedia](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2016.png?raw=true) | 
 | Autor                   | @HelenMoncayo.ucc                | 
 
 ### Revisión
