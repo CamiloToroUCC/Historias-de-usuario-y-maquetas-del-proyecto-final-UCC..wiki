@@ -11,18 +11,18 @@
 |                         | 5. Si el archivo excede el tamaño máximo permitido (10MB), se debe mostrar un mensaje de error. |
 |                         | 6. El sistema debe aceptar un máximo de 10 archivos por publicación. |
 | Mockups                 | ![Mockup de Compartir Contenido Multimedia](https://link-a-tu-mockup.com/mockup-compartir-contenido.png) | 
-| Autor                   | @CamiloToroUCC                 | 
+| Autor                   | @HelenMoncayo.ucc                | 
 
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | La historia incluye todas las funcionalidades necesarias para compartir multimedia. | Helen Alejandra |
-| Consistente   | Consistente con las prácticas de compartir contenido en redes sociales. | Helen Alejandra |
-| Negociable    | La opción de multimedia es valiosa pero podría ser opcional. | Helen Alejandra |
-| Valiosa       | Permite a los usuarios enriquecer sus publicaciones. | Helen Alejandra |
-| Estimable     | Se puede estimar el tiempo de implementación con claridad. | Helen Alejandra |
-| Pequeña       | La historia tiene un tamaño adecuado para un sprint. | Helen Alejandra |
-| Comprobable   | Comprobable mediante pruebas de carga y visualización de multimedia. | Helen Alejandra |
+| Completo      | La historia cubre todos los aspectos necesarios para personalizar el banner. | Camilo Toro |
+| Consistente   | Consistente con las funciones de personalización en plataformas similares. | Camilo Toro  |
+| Negociable    | La personalización es importante, pero puede ser opcional. | Camilo Toro  |
+| Valiosa       | Permite a los usuarios expresar su identidad profesional. | Camilo Toro  |
+| Estimable     | Se puede estimar el tiempo de desarrollo basado en funciones estándar. | Camilo Toro  |
+| Pequeña       | La historia es adecuada para su implementación en un sprint. | Camilo Toro  |
+| Comprobable   | Comprobable mediante pruebas de carga y visualización del banner. | Camilo Toro  |
 
 ---
 
