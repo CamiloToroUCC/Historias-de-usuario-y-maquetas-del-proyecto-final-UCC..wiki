@@ -8,9 +8,9 @@
 |                         | 2. Se debe mostrar un mensaje de error si las credenciales son incorrectas. |
 |                         | 3. El inicio de sesión debe ser seguro utilizando cifrado para proteger los datos del usuario. |
 |                         | 4. El usuario debe poder cerrar sesión de manera segura. |
-|                         | 5. Si el usuario olvida su contraseña, debe haber una opción para recuperarla desde la página de inicio de sesión. |
-|                         | 6. El sistema debe permitir recordar al usuario en dispositivos de confianza si lo solicita. |
-|                         | 7. El sistema debe limitar los intentos fallidos de inicio de sesión y bloquear temporalmente la cuenta después de varios intentos incorrectos. |
+|                         | 5. El sistema debe bloquear la cuenta después de 5 intentos fallidos de inicio de sesión. |
+|                         | 6. Debe permitir recordar la sesión en dispositivos de confianza. |
+|                         | 7. El sistema debe enviar un correo electrónico de notificación ante intentos fallidos reiterados. |
 | Mockups                 | ![Mockup de Iniciar Sesión](https://link-a-tu-mockup.com/mockup-iniciar-sesion.png) | 
 | Autor                   | @CamiloToroUCC                 | 
 
@@ -18,14 +18,25 @@
 
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | La historia está completa con todos los aspectos de seguridad y autenticación incluidos. | Helen Alejandra |
-| Consistente   | La historia es consistente porque se alinea con el flujo de inicio de sesión estándar en plataformas similares. | Helen Alejandra |
-| Negociable    | No es negociable ya que el inicio de sesión es imprescindible para el sistema. | Helen Alejandra |
-| Valiosa       | Es fundamental ya que permite a los usuarios acceder a sus cuentas. | Helen Alejandra |
-| Estimable     | Se puede estimar claramente ya que el proceso de autenticación es conocido. | Helen Alejandra |
-| Pequeña       | Es lo suficientemente pequeña para implementarse en un sprint. | Helen Alejandra |
-| Comprobable   | Se puede comprobar mediante pruebas de inicio y cierre de sesión. | Helen Alejandra |
+| Completo      | Incluye todos los aspectos de seguridad y autenticación. | Helen Alejandra |
+| Consistente   | La historia es consistente con los estándares de inicio de sesión. | Helen Alejandra |
+| Negociable    | No negociable, es esencial para el sistema. | Helen Alejandra |
+| Valiosa       | Es fundamental para el acceso a la plataforma. | Helen Alejandra |
+| Estimable     | Estimable porque sigue patrones comunes de autenticación. | Helen Alejandra |
+| Pequeña       | Adecuada para un sprint. | Helen Alejandra |
+| Comprobable   | Comprobable mediante pruebas de inicio y cierre de sesión. | Helen Alejandra |
 
----
+[Anterior: HU002 - Registro mediante redes sociales](HU002-Registro-mediante-redes-sociales) | [Siguiente: HU003 - Verificación de correo electrónico](HU003-Verificacion-de-correo-electronico)
 
-**Anterior**: [Inicio](/) | **Siguiente**: [HU002 - Registro mediante redes sociales](HU002-Registro-mediante-redes-sociales)
+
+| Criterio      | Comentario                                | Realizado por    |
+|---------------|-------------------------------------------|------------------|
+| Completo      | Incluye todos los aspectos de seguridad y autenticación. | Helen Alejandra |
+| Consistente   | La historia es consistente con los estándares de inicio de sesión. | Helen Alejandra |
+| Negociable    | No negociable, es esencial para el sistema. | Helen Alejandra |
+| Valiosa       | Es fundamental para el acceso a la plataforma. | Helen Alejandra |
+| Estimable     | Estimable porque sigue patrones comunes de autenticación. | Helen Alejandra |
+| Pequeña       | Adecuada para un sprint. | Helen Alejandra |
+| Comprobable   | Comprobable mediante pruebas de inicio y cierre de sesión. | Helen Alejandra |
+
+[Anterior: HU002 - Registro mediante redes sociales](HU002-Registro-mediante-redes-sociales) | [Siguiente: HU003 - Verificación de correo electrónico](HU003-Verificacion-de-correo-electronico)
