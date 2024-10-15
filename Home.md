@@ -3,10 +3,10 @@
 ## Proyecto Lupa Pro
 
 ### Integrantes:
-- **Julián Mera**
-- **Helen Moncayo**
-- **Jhon Moncayo**
-- **Camilo Alejandro Toro Sánchez**
+- **Julián Mera** julian.merad@campusucc.edu.co
+- **Helen Moncayo** helen.moncayo@campusucc.edu.co
+- **Jhon Moncayo** jhon.moncayo@campusucc.edu.co
+- **Camilo Alejandro Toro Sánchez** camilo.torosan@campusucc.edu.co
 
 ## Descripción del Proyecto
 Lupa Pro es una plataforma web innovadora diseñada para conectar profesionales y facilitar el desarrollo de redes laborales. Su objetivo es permitir a los usuarios gestionar sus perfiles, buscar oportunidades laborales y participar en actividades de crecimiento profesional.
