@@ -9,7 +9,7 @@
 |                         | 3. El sistema debe enviar notificaciones al correo electrónico del usuario ante actividad sospechosa. |
 |                         | 4. El sistema debe requerir autenticación multifactor para usuarios de alto privilegio. |
 |                         | 5. El sistema debe informar al usuario sobre el éxito del inicio de sesión o posibles fallos de seguridad. |
-| Mockups                 | ![Mockup Autenticación segura](https://link-a-tu-mockup.com/mockup-autenticacion.png) | 
+| Mockups                 | ![Mockup Autenticación segura](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%204.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
