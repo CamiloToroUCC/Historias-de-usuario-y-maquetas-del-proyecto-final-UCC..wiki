@@ -1,16 +1,3 @@
-### Revisión
-| Criterio      | Comentario                                | Realizado por    |
-|---------------|-------------------------------------------|------------------|
-| Completo      | Incluye todos los pasos necesarios para una autenticación segura. | Helen Alejandra |
-| Consistente   | Consistente con las mejores prácticas de autenticación en plataformas seguras. | Helen Alejandra |
-| Negociable    | No es negociable ya que la seguridad es esencial para la plataforma. | Helen Alejandra |
-| Valiosa       | Protege la integridad de los datos del usuario. | Helen Alejandra |
-| Estimable     | Se puede estimar el tiempo de desarrollo basándoseAquí tienes las historias desde **HU004** hasta **HU020** con enlaces de navegación y criterios de aceptación ampliados.
-
----
-
-### **HU004 - Autenticación segura**
-```markdown
 ## Historia de usuario detallada
 
 | Identificador           | HU004                          | 
@@ -28,11 +15,11 @@
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | La historia incluye todos los aspectos necesarios para una autenticación segura. | Helen Alejandra |
-| Consistente   | Consistente con las mejores prácticas de seguridad en plataformas. | Helen Alejandra |
-| Negociable    | No negociable ya que la seguridad es esencial. | Helen Alejandra |
+| Completo      | Incluye todos los pasos necesarios para una autenticación segura. | Helen Alejandra |
+| Consistente   | Consistente con las mejores prácticas de autenticación en plataformas seguras. | Helen Alejandra |
+| Negociable    | No es negociable ya que la seguridad es esencial para la plataforma. | Helen Alejandra |
 | Valiosa       | Protege la integridad de los datos del usuario. | Helen Alejandra |
-| Estimable     | Se puede estimar claramente su desarrollo. | Helen Alejandra |
+| Estimable     | Se puede estimar el tiempo de desarrollo basándoseAquí tienes las historias desde **HU004** hasta **HU020** con enlaces de navegación y 
 | Pequeña       | La historia tiene un tamaño adecuado. | Helen Alejandra |
 | Comprobable   | Comprobable mediante pruebas de inicio de sesión seguro. | Helen Alejandra |
 
