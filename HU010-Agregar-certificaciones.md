@@ -10,7 +10,7 @@
 |                         | 4. La fecha de obtención no debe ser futura. |
 |                         | 5. El usuario debe poder editar o eliminar certificaciones en cualquier momento. |
 |                         | 6. Las certificaciones deben mostrarse de forma clara en el perfil. |
-| Mockups                 | ![Mockup de Agregar Certificaciones](https://link-a-tu-mockup.com/mockup-agregar-certificaciones.png) | 
+| Mockups                 | ![Mockup de Agregar Certificaciones](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2010.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
