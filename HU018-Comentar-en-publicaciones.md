@@ -10,7 +10,7 @@
 |                         | 4. El sistema debe mostrar la fecha y hora de cada comentario. |
 |                         | 5. El campo de comentario no puede estar vacío; se debe mostrar un mensaje de error si es así. |
 |                         | 6. El sistema debe permitir la respuesta a comentarios, creando un hilo de conversación. |
-| Mockups                 | ![Mockup de Comentar en Publicaciones](https://link-a-tu-mockup.com/mockup-comentar.png) | 
+| Mockups                 | ![Mockup de Comentar en Publicaciones](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2018.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
