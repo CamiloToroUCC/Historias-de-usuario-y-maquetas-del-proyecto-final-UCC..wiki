@@ -13,7 +13,7 @@
 |                         | 7. El campo editado "Descripción" debe permitir hasta 500 caracteres. |
 |                         | 8. Se debe notificar al usuario cuando el perfil haya sido editado correctamente. |
 |                         | 9. El sistema debe permitir que el usuario edite su perfil en cualquier momento. |
-| Mockups                 | ![Mockup de Subir Foto de Perfil][(https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2011.png?raw=true)] | 
+| Mockups                 | ![Mockup de Subir Foto de Perfil](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2011.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
