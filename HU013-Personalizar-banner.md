@@ -3,25 +3,24 @@
 | Identificador           | HU013                          | 
 |-------------------------|--------------------------------| 
 | Nombre                  | Personalizar banner            | 
-| Descripción             | Como usuario registrado, quiero personalizar mi perfil mediante la carga de una imagen para mi banner. | 
-| Criterios de aceptación | 1. El sistema debe permitir la carga de una imagen de banner en formato JPG o PNG. | 
-|                         | 2. La imagen no debe superar los 5 MB de tamaño. |
-|                         | 3. El usuario debe poder cambiar o eliminar el banner en cualquier momento. |
-|                         | 4. Se debe mostrar una vista previa de la imagen antes de subirla. |
-|                         | 5. El banner debe ser visible en el perfil público del usuario después de ser subido. |
-|                         | 6. El usuario debe recibir una notificación de éxito al guardar el banner. |
-| Mockups                 | ![Mockup de Personalizar Banner]((https://github.com/user-attachments/assets/583a9721-159e-4f8f-a8bc-dd787ba20ebb)) | 
-| Autor                   | @HelenMoncayo.ucc                | 
+| Descripción             | Como usuario registrado, quiero personalizar mi banner de perfil subiendo una imagen de fondo para hacerlo más atractivo. | 
+| Criterios de aceptación | 1. El sistema debe permitir la carga de imágenes en formatos JPG o PNG para el banner. | 
+|                         | 2. La imagen debe tener un tamaño máximo de 5 MB. |
+|                         | 3. Se debe mostrar una vista previa del banner antes de guardarlo. |
+|                         | 4. El usuario debe recibir una notificación de éxito al guardar el banner. |
+| Mockups                 | ![Mockup Personalizar Banner][(https://link-a-tu-mockup.com/mockup-personalizar-banner.png](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2013.png?raw=true)) | 
+| Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
+
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | La historia cubre todos los aspectos necesarios para personalizar el banner. | Camilo Toro |
-| Consistente   | Consistente con las funciones de personalización en plataformas similares. | Camilo Toro  |
-| Negociable    | La personalización es importante, pero puede ser opcional. | Camilo Toro  |
-| Valiosa       | Permite a los usuarios expresar su identidad profesional. | Camilo Toro  |
-| Estimable     | Se puede estimar el tiempo de desarrollo basado en funciones estándar. | Camilo Toro  |
-| Pequeña       | La historia es adecuada para su implementación en un sprint. | Camilo Toro  |
-| Comprobable   | Comprobable mediante pruebas de carga y visualización del banner. | Camilo Toro  |
+| Completo      | La historia cubre todos los detalles importantes sobre la personalización del banner. | Helen Alejandra |
+| Consistente   | Consistente con los flujos de personalización visual de perfiles. | Helen Alejandra |
+| Negociable    | No es negociable porque permite personalización visual del perfil. | Helen Alejandra |
+| Valiosa       | Permite que el usuario personalice su espacio. | Helen Alejandra |
+| Estimable     | Fácilmente estimable debido a la sencillez del proceso. | Helen Alejandra |
+| Pequeña       | Historia pequeña y manejable en un sprint. | Helen Alejandra |
+| Comprobable   | Comprobable mediante pruebas de carga y visualización del banner. | Helen Alejandra |
 
 [Anterior: HU012 - Subir foto de perfil](HU012-Subir-foto-de-perfil) | [Siguiente: HU014 - Crear actualizaciones de estado](HU014-Crear-actualizaciones-de-estado)
