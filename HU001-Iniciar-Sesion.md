@@ -26,4 +26,4 @@
 | Pequeña       | Adecuada para un sprint. | Helen Alejandra |
 | Comprobable   | Comprobable mediante pruebas de inicio y cierre de sesión. | Helen Alejandra |
 
-| [Siguiente: HU003 - Verificación de correo electrónico](HU003-Verificacion-de-correo-electronico)
+[Siguiente: HU002 - Registro mediante redes sociales](HU002-Registro-mediante-redes-sociales)
