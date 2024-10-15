@@ -1,18 +1,29 @@
-# HU018 - Comentar en publicaciones
+## Historia de usuario detallada
 
-## Descripción
-Como **usuario registrado**, quiero **comentar en las publicaciones de otros usuarios** para **participar en la conversación**.
+| Identificador           | HU018                          | 
+|-------------------------|--------------------------------| 
+| Nombre                  | Comentar en publicaciones       | 
+| Descripción             | Como usuario registrado, quiero comentar en las publicaciones de otros usuarios para participar en la conversación. | 
+| Criterios de aceptación | 1. El sistema debe permitir al usuario escribir y publicar comentarios en las publicaciones. | 
+|                         | 2. Los comentarios deben ser visibles debajo de la publicación correspondiente. |
+|                         | 3. El usuario debe poder editar o eliminar sus comentarios. |
+|                         | 4. El sistema debe mostrar la fecha y hora de cada comentario. |
+|                         | 5. El campo de comentario no puede estar vacío; se debe mostrar un mensaje de error si es así. |
+|                         | 6. El sistema debe permitir la respuesta a comentarios, creando un hilo de conversación. |
+| Mockups                 | ![Mockup de Comentar en Publicaciones](https://link-a-tu-mockup.com/mockup-comentar.png) | 
+| Autor                   | @CamiloToroUCC                 | 
 
-## Criterios de Aceptación
-1. El sistema debe permitir a los usuarios escribir y publicar comentarios.
-2. Los comentarios deben ser visibles bajo la publicación correspondiente.
-3. El usuario debe poder editar o eliminar sus comentarios.
-4. El número total de comentarios debe mostrarse en cada publicación.
+### Revisión
+| Criterio      | Comentario                                | Realizado por    |
+|---------------|-------------------------------------------|------------------|
+| Completo      | La historia incluye todos los aspectos necesarios para comentar. | Helen Alejandra |
+| Consistente   | Es consistente con las características de interacción en redes sociales. | Helen Alejandra |
+| Negociable    | La función de comentar es esencial para la interacción en la plataforma. | Helen Alejandra |
+| Valiosa       | Permite a los usuarios participar activamente y construir comunidad. | Helen Alejandra |
+| Estimable     | La estimación es clara. | Helen Alejandra |
+| Pequeña       | La historia es adecuada para un sprint. | Helen Alejandra |
+| Comprobable   | Comprobable mediante pruebas de publicación y visualización de comentarios. | Helen Alejandra |
 
-## Mockups
-![Mockup de Comentarios](https://link-a-tu-imagen-mockup.com/mockup-comentarios.png)
+---
 
-## Autor
-[Tu Nombre]
-
-[Anterior: HU017 - Dar "me gusta" a publicaciones](HU017-Dar-me-gusta-a-publicaciones) | [Siguiente: HU019 - Republicar contenido](HU019-Republicar-contenido)
+[Anterior: HU017 - Dar "me gusta" a publicaciones](HU017-Dar-me-gusta) | [Siguiente: HU019 - Republicar contenido](HU019-Republicar-contenido)
