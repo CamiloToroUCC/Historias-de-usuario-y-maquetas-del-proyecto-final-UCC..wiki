@@ -9,6 +9,7 @@
 |                         | 3. El usuario debe poder cambiar o eliminar el banner en cualquier momento. |
 |                         | 4. Se debe mostrar una vista previa de la imagen antes de subirla. |
 |                         | 5. El banner debe ser visible en el perfil público del usuario después de ser subido. |
+|                         | 6. El usuario debe recibir una notificación de éxito al guardar el banner. |
 | Mockups                 | ![Mockup de Personalizar Banner](https://link-a-tu-mockup.com/mockup-personalizar-banner.png) | 
 | Autor                   | @HelenMoncayo.ucc                | 
 
