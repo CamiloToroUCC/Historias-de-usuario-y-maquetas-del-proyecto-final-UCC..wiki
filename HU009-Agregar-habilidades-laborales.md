@@ -24,6 +24,3 @@
 | Comprobable   | Comprobable mediante pruebas de inserción, edición y visualización. | Helen Alejandra |
 
 [Anterior: HU008 - Agregar nivel educativo](HU008-Agregar-nivel-educativo) | [Siguiente: HU010 - Agregar certificaciones](HU010-Agregar-certificaciones)
-
-
-[Anterior: HU008 - Agregar nivel educativo](HU008-Agregar-nivel-educativo) | [Siguiente: HU010 - Agregar certificaciones](HU010-Agregar-certificaciones)
