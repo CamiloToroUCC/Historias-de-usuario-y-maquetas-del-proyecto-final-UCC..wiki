@@ -29,4 +29,3 @@
 ---
 
 **Anterior**: [Inicio](/) | **Siguiente**: [HU002 - Registro mediante redes sociales](/HU002)
-
