@@ -10,7 +10,7 @@
 |                         | 4. Se debe permitir la interacción (comentarios, "me gusta") en las publicaciones. |
 |                         | 5. El contenido no puede estar vacío; se debe mostrar un mensaje de error si es así. |
 |                         | 6. El sistema debe enviar una notificación a los contactos sobre nuevas publicaciones. |
-| Mockups                 | ![Mockup de Publicar en el Perfil](https://link-a-tu-mockup.com/mockup-publicar-perfil.png) | 
+| Mockups                 | ![Mockup de Publicar en el Perfil](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2015.png?raw=true) | 
 | Autor                   | @HelenMoncayo.ucc              | 
 
 ### Revisión
