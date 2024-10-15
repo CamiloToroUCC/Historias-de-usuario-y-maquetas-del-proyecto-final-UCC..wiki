@@ -9,6 +9,8 @@
 |                         | 3. El usuario debe poder eliminar o editar el contenido multimedia. |
 |                         | 4. Se debe mostrar una vista previa del contenido antes de publicarlo. |
 |                         | 5. Si el archivo excede el tamaño máximo permitido (10MB), se debe mostrar un mensaje de error. |
+|                         | 6. Si la imagen no cumple con el formato o tamaño, se debe mostrar un mensaje de error. |
+|                         | 7. El usuario debe recibir un mensaje de confirmación cuando la foto haya sido subida correctamente. |
 | Mockups                 | ![Mockup de Compartir Contenido Multimedia](https://link-a-tu-mockup.com/mockup-compartir-contenido.png) | 
 | Autor                   | @CamiloToroUCC                 | 
 
@@ -25,4 +27,4 @@
 
 ---
 
-[Anterior: HU015 - Publicar en el perfil](HU015-Publicar-en-el-perfil) | [Siguiente: HU017 - Dar "me gusta" a publicaciones](HU017-Dar-me-gusta)
+[Anterior: HU011 - Editar perfil](HU011-Editar-perfil) | [Siguiente: HU013 - Personalizar banner](HU013-Personalizar-banner)
