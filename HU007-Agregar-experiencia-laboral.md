@@ -24,4 +24,4 @@
 | Pequeña       | Adecuada para un sprint. | Helen Alejandra |
 | Comprobable   | Comprobable mediante pruebas de inserción, edición y eliminación de experiencia laboral. | Helen Alejandra |
 
-[Anterior: HU006 - Crear perfil personal](HU006-Crear-perfil-personal) | [Siguiente: HU008 - Agregar nivel educativo](HU008
+[Anterior: HU006 - Crear perfil personal](HU006-Crear-perfil-personal) | [Siguiente: HU008 - Agregar nivel educativo](HU008-Agregar-nivel-educativo)
