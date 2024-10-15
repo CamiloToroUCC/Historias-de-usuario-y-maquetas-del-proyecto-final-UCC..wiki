@@ -10,6 +10,9 @@
 |                         | 4. La foto de perfil debe ser en formato JPG o PNG y tener un tamaño máximo de 2 MB. |
 |                         | 5. Se debe notificar al usuario cuando el perfil haya sido creado correctamente. |
 |                         | 6. El sistema debe permitir que el usuario edite su perfil en cualquier momento. |
+|                         | 7. El tamaño máximo de la imagen debe ser de 2 MB. |
+|                         | 8. La imagen debe ser visible en el perfil público del usuario. |
+|                         | 9. El sistema debe mostrar una vista previa de la imagen antes de subirla. |
 | Mockups                 | ![Mockup de Crear Perfil](https://link-a-tu-mockup.com/mockup-crear-perfil.png) | 
 | Autor                   | @CamiloToroUCC                 | 
 
