@@ -11,17 +11,17 @@
 |                         | 5. El contenido no puede estar vacío; se debe mostrar un mensaje de error si es así. |
 |                         | 6. El sistema debe enviar una notificación a los contactos sobre nuevas publicaciones. |
 | Mockups                 | ![Mockup de Publicar en el Perfil](https://link-a-tu-mockup.com/mockup-publicar-perfil.png) | 
-| Autor                   | @CamiloToroUCC                 | 
+| Autor                   | @HelenMoncayo.ucc              | 
 
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
-| Completo      | La historia incluye todas las acciones necesarias para publicar contenido. | Helen Alejandra |
-| Consistente   | Consistente con el flujo de publicación en redes sociales. | Helen Alejandra |
-| Negociable    | No es negociable, ya que la publicación de contenido es esencial. | Helen Alejandra |
-| Valiosa       | Permite a los usuarios compartir información valiosa con su red. | Helen Alejandra |
-| Estimable     | Se puede estimar con claridad el tiempo de desarrollo. | Helen Alejandra |
-| Pequeña       | La historia es manejable y adecuada para su implementación. | Helen Alejandra |
-| Comprobable   | Comprobable mediante pruebas de publicación y visualización de contenido. | Helen Alejandra |
+| Completo      | La historia cubre todos los aspectos necesarios para personalizar el banner. | Camilo Toro |
+| Consistente   | Consistente con las funciones de personalización en plataformas similares. | Camilo Toro  |
+| Negociable    | La personalización es importante, pero puede ser opcional. | Camilo Toro  |
+| Valiosa       | Permite a los usuarios expresar su identidad profesional. | Camilo Toro  |
+| Estimable     | Se puede estimar el tiempo de desarrollo basado en funciones estándar. | Camilo Toro  |
+| Pequeña       | La historia es adecuada para su implementación en un sprint. | Camilo Toro  |
+| Comprobable   | Comprobable mediante pruebas de carga y visualización del banner. | Camilo Toro  |
 
 [Anterior: HU014 - Crear actualizaciones de estado](HU014-Crear-actualizaciones-de-estado) | [Siguiente: HU016 - Compartir contenido multimedia](HU016-Compartir-contenido-multimedia)
