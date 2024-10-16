@@ -10,7 +10,7 @@
 |                         | 4. El sistema debe mostrar una notificación al usuario al dar "me gusta". |
 |                         | 5. El sistema debe evitar que un usuario dé "me gusta" múltiples veces a la misma publicación. |
 |                         | 6. La acción de "dar me gusta" debe ser registrada para análisis de interacción. |
-| Mockups                 | ![Mockup de Dar Me Gusta](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2017.png?raw=true) | 
+| Mockups                 | ![Mockup de Dar Me Gusta](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2017.png?raw=true)![](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups2HTML/Mk%2017.02.png?raw=true)![](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups2HTML/Mk%2017.png?raw=true) | 
 | Autor                   | @HelenMoncayo.ucc              | 
 
 ### Revisión
