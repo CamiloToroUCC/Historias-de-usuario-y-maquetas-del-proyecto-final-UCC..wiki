@@ -1,7 +1,5 @@
 # Lupa Pro
 
-## Proyecto Lupa Pro
-
 ### Integrantes:
 - **Julián Mera** julian.merad@campusucc.edu.co
 - **Helen Moncayo** helen.moncayo@campusucc.edu.co
