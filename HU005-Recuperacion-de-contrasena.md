@@ -10,7 +10,7 @@
 |                         | 4. Si el correo no está registrado, el sistema debe mostrar un mensaje de error. |
 |                         | 5. El sistema debe requerir una nueva contraseña que cumpla con criterios de seguridad (mínimo 8 caracteres, una letra mayúscula, un número, y un símbolo). |
 |                         | 6. Se debe notificar al usuario cuando la contraseña haya sido restablecida con éxito. |
-| Mockups                 | ![Mockup de Recuperación de Contraseña](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%205.png?raw=true) | 
+| Mockups                 | ![Mockup de Recuperación de Contraseña](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups2HTML/Mk%205.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
