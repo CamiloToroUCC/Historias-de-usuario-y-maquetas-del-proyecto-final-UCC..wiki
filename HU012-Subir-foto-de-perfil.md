@@ -11,7 +11,7 @@
 |                         | 5. Si el archivo excede el tamaño máximo permitido (10MB), se debe mostrar un mensaje de error. |
 |                         | 6. Si la imagen no cumple con el formato o tamaño, se debe mostrar un mensaje de error. |
 |                         | 7. El usuario debe recibir un mensaje de confirmación cuando la foto haya sido subida correctamente. |
-| Mockups                 | ![Mockup de Compartir Contenido Multimedia](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2012.png?raw=true) | 
+| Mockups                 | ![Mockup de Compartir Contenido Multimedia](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups2HTML/Mk%2012.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
