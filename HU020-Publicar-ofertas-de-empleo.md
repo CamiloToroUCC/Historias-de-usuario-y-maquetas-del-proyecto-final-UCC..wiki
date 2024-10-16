@@ -10,7 +10,7 @@
 |                         | 4. El sistema debe enviar notificaciones a los usuarios relevantes sobre nuevas ofertas. |
 |                         | 5. Todos los campos obligatorios deben ser validados (título, descripción). |
 |                         | 6. El sistema debe mostrar un mensaje de éxito al publicar una oferta. |
-| Mockups                 | ![Mockup de Publicar Ofertas](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2020.png?raw=true) | 
+| Mockups                 | ![Mockup de Publicar Ofertas](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups2HTML/Mk%2020.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
