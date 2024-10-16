@@ -10,7 +10,7 @@
 |                         | 4. El sistema debe reconocer la fuente original de la publicación. |
 |                         | 5. Se debe mostrar un mensaje de éxito al republicar. |
 |                         | 6. El sistema debe evitar que el usuario republique la misma publicación varias veces en un corto período de tiempo. |
-| Mockups                 | ![Mockup de Republicar Contenido](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2019.png?raw=true) | 
+| Mockups                 | ![Mockup de Republicar Contenido](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups2HTML/Mk%2019.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
