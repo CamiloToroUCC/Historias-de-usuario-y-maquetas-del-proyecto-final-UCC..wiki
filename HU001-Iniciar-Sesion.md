@@ -11,7 +11,7 @@
 |                         | 5. El sistema debe bloquear la cuenta después de 5 intentos fallidos de inicio de sesión. |
 |                         | 6. Debe permitir recordar la sesión en dispositivos de confianza. |
 |                         | 7. El sistema debe enviar un correo electrónico de notificación ante intentos fallidos reiterados. |
-| Mockups                 | ![Mockup de Iniciar Sesión](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%201.png?raw=true) | 
+| Mockups                 | ![Mockup de Iniciar Sesión](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups2HTML/Mk%201.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
