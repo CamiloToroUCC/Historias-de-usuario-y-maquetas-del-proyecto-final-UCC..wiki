@@ -13,7 +13,7 @@
 |                         | 7. El tamaño máximo de la imagen debe ser de 2 MB. |
 |                         | 8. La imagen debe ser visible en el perfil público del usuario. |
 |                         | 9. El sistema debe mostrar una vista previa de la imagen antes de subirla. |
-| Mockups                 | ![Mockup de Crear Perfil](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%206.png?raw=true) | 
+| Mockups                 | ![Mockup de Crear Perfil](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups2HTML/Mk%206.png?raw=true) | 
 | Autor                   | @CamiloToroUCC                 | 
 
 ### Revisión
