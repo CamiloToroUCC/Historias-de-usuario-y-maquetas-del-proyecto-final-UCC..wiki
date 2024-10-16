@@ -10,7 +10,7 @@
 |                         | 4. Se debe permitir la inclusión de contenido multimedia en las actualizaciones. |
 |                         | 5. Las actualizaciones no pueden estar vacías; se debe mostrar un mensaje de error. |
 |                         | 6. El sistema debe notificar a los contactos sobre las nuevas actualizaciones. |
-| Mockups                 | ![Mockup de Crear Actualizaciones](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups/Frame%2014.png?raw=true) | 
+| Mockups                 | ![Mockup de Crear Actualizaciones](https://github.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./blob/main/Mokups2HTML/Mk%2014.png?raw=true) | 
 | Autor                   | @HelenMoncayo.ucc              | 
 
 
