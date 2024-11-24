@@ -1,0 +1,34 @@
+# 5. Otros requerimientos no funcionales
+
+## 5.1 Lista de requerimientos no funcionales y sus aspectos
+
+### 5.1.1 Rendimiento
+- **5.1.1.1**: El sistema debe soportar la entrada de numerosos usuarios con tiempos de respuesta óptimos.
+- **5.1.1.2**: El sistema debe soportar el flujo de grandes cantidades de datos y mantener tiempos de respuesta óptimos.
+
+### 5.1.2 Seguridad
+- **5.1.2.1**: Implementar medidas de seguridad para proteger la información personal de los usuarios.
+- **5.1.2.2**: El sistema debe estar protegido contra accesos no autorizados.
+- **5.1.2.3**: El sistema debe estar protegido contra ataques cibernéticos.
+
+### 5.1.3 Usabilidad
+- **5.1.3.1**: La interfaz debe ser intuitiva y fácil de usar.
+- **5.1.3.2**: La interfaz debe tener un diseño adaptativo para dispositivos móviles y de escritorio.
+- **5.1.3.3**: La plataforma debe cumplir con estándares de accesibilidad que permitan su uso por personas con discapacidades.
+
+### 5.1.4 Escalabilidad y Actualizaciones
+- **5.1.4.1**: La arquitectura del sistema debe permitir la adición de nuevas funcionalidades y el crecimiento en la base de usuarios sin degradar el rendimiento.
+- **5.1.4.2**: La arquitectura del sistema debe soportar el crecimiento en la base de usuarios sin degradar el rendimiento.
+- **5.1.4.3**: Las actualizaciones de la plataforma deben realizarse de manera que no afecten los datos ni las configuraciones de los usuarios.
+
+### 5.1.5 Compatibilidad
+- **5.1.5.1**: La plataforma debe ser compatible con dispositivos móviles con sistemas operativos Android y iOS.
+- **5.1.5.2**: El sistema debe permitir la integración con APIs de terceros, como plataformas de pago, autenticación mediante redes sociales y servicios de mensajería.
+- **5.1.5.3**: La plataforma debe ser compatible con los navegadores web más utilizados, como Google Chrome, Mozilla Firefox, Microsoft Edge y Safari.
+- **5.1.5.4**: El sistema debe ofrecer soporte multilingüe, comenzando con español e inglés como idiomas base.
+
+### 5.1.6 Legal y Normativo
+- **5.1.6.1**: El sistema debe cumplir con las leyes y regulaciones locales en las regiones donde se opera.
+  - **5.1.6.1.1**: Incluir las normativas de protección de datos.
+  - **5.1.6.1.2**: Incluir las normativas de protección de menores de edad.
+  - **5.1.6.1.3**: Incluir las normativas de derechos de autor y las leyes de propiedad intelectual.
