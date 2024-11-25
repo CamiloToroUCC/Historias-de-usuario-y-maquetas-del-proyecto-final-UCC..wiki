@@ -32,3 +32,7 @@
   - **5.1.6.1.1**: Incluir las normativas de protección de datos.
   - **5.1.6.1.2**: Incluir las normativas de protección de menores de edad.
   - **5.1.6.1.3**: Incluir las normativas de derechos de autor y las leyes de propiedad intelectual.
+## 5.2 Objetivos de negocio
+### 5.2.1 Primer Objetivo de Negocio
+![](https://i.postimg.cc/QMK28qyR/Captura-de-pantalla-2024-08-13-112521.png)
+
