@@ -32,7 +32,21 @@
   - **5.1.6.1.1**: Incluir las normativas de protección de datos.
   - **5.1.6.1.2**: Incluir las normativas de protección de menores de edad.
   - **5.1.6.1.3**: Incluir las normativas de derechos de autor y las leyes de propiedad intelectual.
-## 5.2 Objetivos de negocio
+## 5.2 Objetivos de Negocio
 ### 5.2.1 Primer Objetivo de Negocio
-![](https://i.postimg.cc/QMK28qyR/Captura-de-pantalla-2024-08-13-112521.png)
-
+![](https://i.postimg.cc/Y9v26gj7/Captura-de-pantalla-2024-11-25-180721.png)
+### 5.2.2 Segundo Objetivo de Negocio
+![](https://i.postimg.cc/rm7VQmtr/Captura-de-pantalla-2024-11-25-181000.png)
+### 5.2.3 Tercer Objetivo de Negocio
+![](https://i.postimg.cc/NFhtRzW8/Captura-de-pantalla-2024-11-25-181232.png)
+### 5.2.4 Cuarto Objetivo de Negocio 
+![](https://i.postimg.cc/NG1qWb3V/Captura-de-pantalla-2024-11-25-182528.png)
+## 5.3 Restricciones de Negocio
+### 5.3.1 Primera Restricción de Negocio
+![](https://i.postimg.cc/PqL0KMbS/Captura-de-pantalla-2024-11-25-183530.png)
+### 5.3.2 Segunda Restricción de Negocio 
+![](https://i.postimg.cc/x8Q7fDwZ/Captura-de-pantalla-2024-11-25-183701.png)
+### 5.3.3 Tercera Restricción de Negocio
+![](https://i.postimg.cc/RVX8BYXP/Captura-de-pantalla-2024-11-25-183933.png)
+### 5.3.4 Cuarta Restricción de Negocio 
+![](https://i.postimg.cc/Z5QM9dkp/Captura-de-pantalla-2024-11-25-184155.png)
