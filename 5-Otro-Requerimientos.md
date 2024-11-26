@@ -12,6 +12,10 @@
 - **5.1.2.1**: Implementar medidas de seguridad para proteger la información personal de los usuarios.
 - **5.1.2.2**: El sistema debe estar protegido contra accesos no autorizados.
 - **5.1.2.3**: El sistema debe estar protegido contra ataques cibernéticos.
+![image](https://github.com/user-attachments/assets/443bec5d-9e3c-4c81-a824-d4b5281118c2)
+![image](https://github.com/user-attachments/assets/2fa6d758-b729-4854-95bd-cfa7cdb3169d)
+![image](https://github.com/user-attachments/assets/7679c601-1617-4d46-8576-a8c4d24658c0)
+
 
 ### 5.1.3 Usabilidad
 - **5.1.3.1**: La interfaz debe ser intuitiva y fácil de usar.
