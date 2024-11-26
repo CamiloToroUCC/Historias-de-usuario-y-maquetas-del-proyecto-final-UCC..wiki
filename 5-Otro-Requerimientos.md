@@ -21,6 +21,7 @@
 - **5.1.3.1**: La interfaz debe ser intuitiva y fácil de usar.
 - **5.1.3.2**: La interfaz debe tener un diseño adaptativo para dispositivos móviles y de escritorio.
 - **5.1.3.3**: La plataforma debe cumplir con estándares de accesibilidad que permitan su uso por personas con discapacidades.
+
 ![image](https://github.com/user-attachments/assets/f5c17932-5c9e-4133-87e7-e72a5f97de5f)
 ![image](https://github.com/user-attachments/assets/ef9e4417-be9a-487d-9840-ca89d01dc434)
 ![image](https://github.com/user-attachments/assets/be63b439-9791-46a3-81de-2b02ba8a12b4)
