@@ -91,3 +91,6 @@
 ![](https://i.postimg.cc/Hx82fZjh/Captura-de-pantalla-2024-11-25-194646.png) 
 ### 5.3.6 Sexta Restricción Tecnológica
 ![](https://i.postimg.cc/8chbC7Rd/Captura-de-pantalla-2024-11-25-194758.png) 
+## 5.4 Árbol de utilidades 
+![](https://i.postimg.cc/8chbC7Rd/Captura-de-pantalla-2024-11-25-194758.png) 
+
