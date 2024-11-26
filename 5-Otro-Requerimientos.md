@@ -14,6 +14,7 @@
 - **5.1.2.1**: Implementar medidas de seguridad para proteger la información personal de los usuarios.
 - **5.1.2.2**: El sistema debe estar protegido contra accesos no autorizados.
 - **5.1.2.3**: El sistema debe estar protegido contra ataques cibernéticos.
+
 ![image](https://github.com/user-attachments/assets/443bec5d-9e3c-4c81-a824-d4b5281118c2)
 ![image](https://github.com/user-attachments/assets/2fa6d758-b729-4854-95bd-cfa7cdb3169d)
 ![image](https://github.com/user-attachments/assets/7679c601-1617-4d46-8576-a8c4d24658c0)
@@ -44,6 +45,7 @@
 - **5.1.5.2**: El sistema debe permitir la integración con APIs de terceros, como plataformas de pago, autenticación mediante redes sociales y servicios de mensajería.
 - **5.1.5.3**: La plataforma debe ser compatible con los navegadores web más utilizados, como Google Chrome, Mozilla Firefox, Microsoft Edge y Safari.
 - **5.1.5.4**: El sistema debe ofrecer soporte multilingüe, comenzando con español e inglés como idiomas base.
+
 ![image](https://github.com/user-attachments/assets/09d46e79-4711-4215-9279-56e9a91be292)
 ![image](https://github.com/user-attachments/assets/9a20f4f1-e22c-48e3-b79a-9e7ec2d7fc22)
 ![image](https://github.com/user-attachments/assets/4a852064-ad70-4da4-9e33-375c0e10b57e)
