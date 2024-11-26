@@ -92,5 +92,6 @@
 ### 5.3.6 Sexta Restricción Tecnológica
 ![](https://i.postimg.cc/8chbC7Rd/Captura-de-pantalla-2024-11-25-194758.png) 
 ## 5.4 Árbol de utilidades 
+### Enlace : https://miro.com/app/board/uXjVL_luqv4=/
 ![](https://raw.githubusercontent.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./refs/heads/main/Mokups2HTML/Customer%20Journey%20Map.jpg) 
 
