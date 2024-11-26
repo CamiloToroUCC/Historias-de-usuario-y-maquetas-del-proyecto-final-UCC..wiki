@@ -53,6 +53,7 @@
   - **5.1.6.1.1**: Incluir las normativas de protección de datos.
   - **5.1.6.1.2**: Incluir las normativas de protección de menores de edad.
   - **5.1.6.1.3**: Incluir las normativas de derechos de autor y las leyes de propiedad intelectual.
+
 ![image](https://github.com/user-attachments/assets/8231112a-39a6-40c6-ad99-acac7d5aa161)
 
 ## 5.2 Objetivos de Negocio
