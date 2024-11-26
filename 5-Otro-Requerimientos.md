@@ -31,6 +31,7 @@
 - **5.1.4.1**: La arquitectura del sistema debe permitir la adición de nuevas funcionalidades y el crecimiento en la base de usuarios sin degradar el rendimiento.
 - **5.1.4.2**: La arquitectura del sistema debe soportar el crecimiento en la base de usuarios sin degradar el rendimiento.
 - **5.1.4.3**: Las actualizaciones de la plataforma deben realizarse de manera que no afecten los datos ni las configuraciones de los usuarios.
+
 ![image](https://github.com/user-attachments/assets/f45d87be-fb42-4d81-9358-b32c40eaf2ae)
 ![image](https://github.com/user-attachments/assets/3f404737-6f52-4a77-9da3-ba972f5e2c30)
 ![image](https://github.com/user-attachments/assets/d2468b3a-1f02-4e9e-ab64-1c53415dbb12)
