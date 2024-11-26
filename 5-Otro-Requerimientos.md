@@ -50,3 +50,16 @@
 ![](https://i.postimg.cc/RVX8BYXP/Captura-de-pantalla-2024-11-25-183933.png)
 ### 5.3.4 Cuarta Restricción de Negocio 
 ![](https://i.postimg.cc/Z5QM9dkp/Captura-de-pantalla-2024-11-25-184155.png)
+## 5.3 Restricciones Tecnológicas
+### 5.3.1 Primera Restricción Tecnológica 
+![](https://i.postimg.cc/nVQR5zDh/Captura-de-pantalla-2024-11-25-194122.png)
+### 5.3.2 Segunda Restricción Tecnológica 
+![](https://i.postimg.cc/HswSYh3G/Captura-de-pantalla-2024-11-25-194237.png)
+### 5.3.3 Tercera Restricción Tecnológica
+ ![](https://i.postimg.cc/7L6XNY4D/Captura-de-pantalla-2024-11-25-194401.png)
+### 5.3.4 Cuarta Restricción Tecnológica
+![](https://i.postimg.cc/BvVp79ZF/Captura-de-pantalla-2024-11-25-194543.png) 
+### 5.3.5 Quinta Restricción Tecnológica
+![](https://i.postimg.cc/Hx82fZjh/Captura-de-pantalla-2024-11-25-194646.png) 
+### 5.3.6 Sexta Restricción Tecnológica
+![](https://i.postimg.cc/8chbC7Rd/Captura-de-pantalla-2024-11-25-194758.png) 
