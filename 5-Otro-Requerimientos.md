@@ -21,23 +21,38 @@
 - **5.1.3.1**: La interfaz debe ser intuitiva y fácil de usar.
 - **5.1.3.2**: La interfaz debe tener un diseño adaptativo para dispositivos móviles y de escritorio.
 - **5.1.3.3**: La plataforma debe cumplir con estándares de accesibilidad que permitan su uso por personas con discapacidades.
+![image](https://github.com/user-attachments/assets/f5c17932-5c9e-4133-87e7-e72a5f97de5f)
+![image](https://github.com/user-attachments/assets/ef9e4417-be9a-487d-9840-ca89d01dc434)
+![image](https://github.com/user-attachments/assets/be63b439-9791-46a3-81de-2b02ba8a12b4)
+
 
 ### 5.1.4 Escalabilidad y Actualizaciones
 - **5.1.4.1**: La arquitectura del sistema debe permitir la adición de nuevas funcionalidades y el crecimiento en la base de usuarios sin degradar el rendimiento.
 - **5.1.4.2**: La arquitectura del sistema debe soportar el crecimiento en la base de usuarios sin degradar el rendimiento.
 - **5.1.4.3**: Las actualizaciones de la plataforma deben realizarse de manera que no afecten los datos ni las configuraciones de los usuarios.
+![image](https://github.com/user-attachments/assets/f45d87be-fb42-4d81-9358-b32c40eaf2ae)
+![image](https://github.com/user-attachments/assets/3f404737-6f52-4a77-9da3-ba972f5e2c30)
+![image](https://github.com/user-attachments/assets/d2468b3a-1f02-4e9e-ab64-1c53415dbb12)
+
 
 ### 5.1.5 Compatibilidad
 - **5.1.5.1**: La plataforma debe ser compatible con dispositivos móviles con sistemas operativos Android y iOS.
 - **5.1.5.2**: El sistema debe permitir la integración con APIs de terceros, como plataformas de pago, autenticación mediante redes sociales y servicios de mensajería.
 - **5.1.5.3**: La plataforma debe ser compatible con los navegadores web más utilizados, como Google Chrome, Mozilla Firefox, Microsoft Edge y Safari.
 - **5.1.5.4**: El sistema debe ofrecer soporte multilingüe, comenzando con español e inglés como idiomas base.
+![image](https://github.com/user-attachments/assets/09d46e79-4711-4215-9279-56e9a91be292)
+![image](https://github.com/user-attachments/assets/9a20f4f1-e22c-48e3-b79a-9e7ec2d7fc22)
+![image](https://github.com/user-attachments/assets/4a852064-ad70-4da4-9e33-375c0e10b57e)
+![image](https://github.com/user-attachments/assets/b06f657b-d1b3-4174-abf9-7aff3a5a8593)
+
 
 ### 5.1.6 Legal y Normativo
 - **5.1.6.1**: El sistema debe cumplir con las leyes y regulaciones locales en las regiones donde se opera.
   - **5.1.6.1.1**: Incluir las normativas de protección de datos.
   - **5.1.6.1.2**: Incluir las normativas de protección de menores de edad.
   - **5.1.6.1.3**: Incluir las normativas de derechos de autor y las leyes de propiedad intelectual.
+![image](https://github.com/user-attachments/assets/8231112a-39a6-40c6-ad99-acac7d5aa161)
+
 ## 5.2 Objetivos de Negocio
 ### 5.2.1 Primer Objetivo de Negocio
 ![](https://i.postimg.cc/Y9v26gj7/Captura-de-pantalla-2024-11-25-180721.png)
