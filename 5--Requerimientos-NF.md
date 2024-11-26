@@ -91,6 +91,9 @@
 ![](https://i.postimg.cc/Hx82fZjh/Captura-de-pantalla-2024-11-25-194646.png) 
 ### 5.3.6 Sexta Restricción Tecnológica
 ![](https://i.postimg.cc/8chbC7Rd/Captura-de-pantalla-2024-11-25-194758.png) 
+## 5.4 Requisito significativo de arquitectura
+![image](https://github.com/user-attachments/assets/f2bba602-5154-4e2e-bc72-f42fcf50e484)
+
 ## 5.4 Árbol de utilidades 
 ### Enlace : https://miro.com/app/board/uXjVL_luqv4=/
 ![](https://raw.githubusercontent.com/CamiloToroUCC/Historias-de-usuario-y-maquetas-del-proyecto-final-UCC./refs/heads/main/Mokups2HTML/Customer%20Journey%20Map.jpg) 
