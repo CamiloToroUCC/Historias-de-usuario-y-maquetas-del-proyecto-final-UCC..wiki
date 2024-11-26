@@ -6,7 +6,6 @@
 - **5.1.1.1**: El sistema debe soportar la entrada de numerosos usuarios con tiempos de respuesta óptimos.
 - **5.1.1.2**: El sistema debe soportar el flujo de grandes cantidades de datos y mantener tiempos de respuesta óptimos.
 ![image](https://github.com/user-attachments/assets/8def65cc-1e8b-4807-acd7-bee43ad7290a)
-
 ![image](https://github.com/user-attachments/assets/f9d85998-514b-4dec-af80-aba2af2c49ee)
 
 ### 5.1.2 Seguridad
