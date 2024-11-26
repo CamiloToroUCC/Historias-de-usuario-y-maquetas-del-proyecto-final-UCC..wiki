@@ -1,4 +1,4 @@
-# 5. Otros requerimientos no funcionales
+# 5. Requerimientos No Funcionales
 
 ## 5.1 Lista de requerimientos no funcionales y sus aspectos
 
